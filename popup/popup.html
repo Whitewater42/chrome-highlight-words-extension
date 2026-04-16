@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Custom Highlighter</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="header">
+    <h1>Custom Highlighter</h1>
+    <div class="header-controls">
+      <div class="toggle-container">
+        <div id="masterToggle" class="toggle active"></div>
+      </div>
+      <button id="openOptions" title="Open settings">⚙️</button>
+    </div>
+  </div>
+  
+  <div id="listContainer"></div>
+  
+  <div class="whitelist-controls">
+    <div class="whitelist-label">Add/Remove current site from whitelist</div>
+    <div class="whitelist-buttons">
+      <button id="addToWhitelist" class="whitelist-button">+ Add Site</button>
+      <button id="removeFromWhitelist" class="whitelist-button remove">- Remove Site</button>
+    </div>
+    <div id="currentSite" class="current-site"></div>
+  </div>
+  
+  <button id="addList" class="add-button">+ Add New List</button>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

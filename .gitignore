@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Logs
+*.log
+
+# Backups and exported user data
+highlighter-backup-*.json
+\! Exported Data/
+
+# Dev notes
+Next Prompts.txt
